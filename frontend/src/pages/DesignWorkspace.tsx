@@ -58,6 +58,7 @@ import FurnitureRoomAssignmentOptimizationPerformanceDashboard from "../componen
 import FurnitureRoomAssignmentOptimizationComparisonDashboard from "../components/FurnitureRoomAssignmentOptimizationComparisonDashboard";
 import FurnitureRoomAssignmentOptimizationDecisionCenter from "../components/FurnitureRoomAssignmentOptimizationDecisionCenter";
 import FurnitureRoomAssignmentOptimizationDecisionAnalytics from "../components/FurnitureRoomAssignmentOptimizationDecisionAnalytics";
+import FurnitureRoomAssignmentOptimizationDecisionPerformance from "../components/FurnitureRoomAssignmentOptimizationDecisionPerformance";
 type ViewMode = "2D" | "3D";
 
 type TransformMode = "translate" | "rotate";
@@ -1013,6 +1014,9 @@ export default function DesignWorkspace() {
   furniture={project.furniture}
 />
 <FurnitureRoomAssignmentOptimizationDecisionAnalytics
+  furniture={project.furniture}
+/>
+<FurnitureRoomAssignmentOptimizationDecisionPerformance
   furniture={project.furniture}
 />
   <RoomPresets
