@@ -66,6 +66,7 @@ import FurnitureRoomAssignmentOptimizationDecisionActionTracker from "../compone
 import FurnitureRoomAssignmentOptimizationDecisionActionAnalytics from "../components/FurnitureRoomAssignmentOptimizationDecisionActionAnalytics";
 import FurnitureRoomAssignmentOptimizationDecisionActionPerformance from "../components/FurnitureRoomAssignmentOptimizationDecisionActionPerformance";
 import FurnitureRoomAssignmentDecisionActionOutcomes from "../components/FurnitureRoomAssignmentDecisionActionOutcomes";
+import FurnitureRoomAssignmentDecisionActionOutcomeAnalytics from "../components/FurnitureRoomAssignmentDecisionActionOutcomeAnalytics";
 type ViewMode = "2D" | "3D";
 
 type TransformMode = "translate" | "rotate";
@@ -1037,6 +1038,7 @@ export default function DesignWorkspace() {
 <FurnitureRoomAssignmentOptimizationDecisionActionAnalytics />
 <FurnitureRoomAssignmentOptimizationDecisionActionPerformance />
 <FurnitureRoomAssignmentDecisionActionOutcomes />
+<FurnitureRoomAssignmentDecisionActionOutcomeAnalytics />
   <RoomPresets
   currentRoom={project.room}
   onApply={handleApplyPreset}
