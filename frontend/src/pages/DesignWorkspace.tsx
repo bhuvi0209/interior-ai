@@ -69,6 +69,7 @@ import FurnitureRoomAssignmentDecisionActionOutcomes from "../components/Furnitu
 import FurnitureRoomAssignmentDecisionActionOutcomeAnalytics from "../components/FurnitureRoomAssignmentDecisionActionOutcomeAnalytics";
 import FurnitureRoomAssignmentDecisionActionOutcomeTrends from "../components/FurnitureRoomAssignmentDecisionActionOutcomeTrends";
 import FurnitureRoomAssignmentDecisionActionOutcomeInsights from "../components/FurnitureRoomAssignmentDecisionActionOutcomeInsights";
+import FurnitureRoomAssignmentDecisionActionOutcomeImprovementPlanner from "../components/FurnitureRoomAssignmentDecisionActionOutcomeImprovementPlanner";
 type ViewMode = "2D" | "3D";
 
 type TransformMode = "translate" | "rotate";
@@ -1043,6 +1044,7 @@ export default function DesignWorkspace() {
 <FurnitureRoomAssignmentDecisionActionOutcomeAnalytics />
 <FurnitureRoomAssignmentDecisionActionOutcomeTrends />
 <FurnitureRoomAssignmentDecisionActionOutcomeInsights />
+<FurnitureRoomAssignmentDecisionActionOutcomeImprovementPlanner />
   <RoomPresets
   currentRoom={project.room}
   onApply={handleApplyPreset}
